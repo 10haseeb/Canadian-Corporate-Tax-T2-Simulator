@@ -46,7 +46,7 @@ One-click execution is available through Run Report.cmd on a configured Windows 
 
 ## Scope
 
-Designed for a fictional Ontario CCPC earning active business income in 2025. Advanced corporate taxation is excluded.
+Designed for a fictional Ontario CCPC earning active business income in 2025. 
 
 Educational purposes only. Not for actual tax filing.
 
