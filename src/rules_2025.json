@@ -1,0 +1,39 @@
+{
+  "year": 2025,
+  "meal_disallowed": 0.5,
+  "loss_years": 20,
+  "cca": {
+    "8": {
+      "rate": 0.2,
+      "riip_extra_base": 0.5
+    },
+    "50": {
+      "rate": 0.55
+    }
+  },
+  "capital_range": [
+    10000000,
+    50000000
+  ],
+  "federal": {
+    "limit": 500000,
+    "aaii_range": [
+      50000,
+      150000
+    ],
+    "basic": 0.38,
+    "abatement": 0.1,
+    "sbd": 0.19,
+    "general_reduction": 0.13
+  },
+  "ontario": {
+    "limit": 500000,
+    "aaii_range": null,
+    "small": 0.032,
+    "general": 0.115
+  },
+  "grip_factor": 0.72,
+  "excess_rate": 0.2,
+  "dividend_denominator": 60,
+  "dividend_numerator": 23
+}
