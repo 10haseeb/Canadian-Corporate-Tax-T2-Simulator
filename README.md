@@ -12,7 +12,7 @@ Built using Python, Excel and OpenAI Codex.
 
 - Calculates taxable income, CCA and corporate income tax.
 - Calculates federal and Ontario tax using the small business deduction.
-- Compares four tax planning scenarios.
+- Compares four tax planning scenarios to evaluate the impact of claiming or deferring CCA and non-capital loss deductions.
 - Generates a simulated T2 return and professional tax working papers.
 
 ## Sample Results
